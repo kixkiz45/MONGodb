@@ -4,7 +4,7 @@ const fs = require("fs");
 // Connect to MongoDB
 mongoose
   .connect(
-    "YOUR MONGODB CONNECTION STRING",
+    "mongodb://127.0.0.1:27017/EcommerceAppDb",
     {
       useNewUrlParser: true,
       useUnifiedTopology: true,
